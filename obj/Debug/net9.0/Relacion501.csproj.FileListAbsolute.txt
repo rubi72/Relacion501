@@ -1,0 +1,14 @@
+C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\bin\Debug\net9.0\Relacion501.exe
+C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\bin\Debug\net9.0\Relacion501.deps.json
+C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\bin\Debug\net9.0\Relacion501.runtimeconfig.json
+C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\bin\Debug\net9.0\Relacion501.dll
+C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\bin\Debug\net9.0\Relacion501.pdb
+C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\obj\Debug\net9.0\Relacion501.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\obj\Debug\net9.0\Relacion501.AssemblyInfoInputs.cache
+C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\obj\Debug\net9.0\Relacion501.AssemblyInfo.cs
+C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\obj\Debug\net9.0\Relacion501.csproj.CoreCompileInputs.cache
+C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\obj\Debug\net9.0\Relacion501.dll
+C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\obj\Debug\net9.0\refint\Relacion501.dll
+C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\obj\Debug\net9.0\Relacion501.pdb
+C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\obj\Debug\net9.0\Relacion501.genruntimeconfig.cache
+C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\obj\Debug\net9.0\ref\Relacion501.dll
