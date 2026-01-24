@@ -12,3 +12,4 @@ C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\ob
 C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\obj\Debug\net9.0\Relacion501.pdb
 C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\obj\Debug\net9.0\Relacion501.genruntimeconfig.cache
 C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\obj\Debug\net9.0\ref\Relacion501.dll
+C:\Users\jorG 07\Documents\1º DAM\Programacion\TareaCasa\Unidad5\Relacion501\obj\Debug\net9.0\Relacion501.sourcelink.json
