@@ -5,10 +5,31 @@ class Program
   static void Main(string[] args)
   {
     Console.Clear();
-    var receta1 = new Receta(3, "el papu pro", ["papas", "huevos", "filete", "arroz"]);
-    var receta2 = new Receta(3, "el noob", ["pene rico", "macarrones"]);
 
-    Console.WriteLine(receta1);
-    Console.WriteLine(receta2);
+    Receta[] recetas = new Receta[]
+  {
+    new Receta(1, "Pasta", Dificultad.Intermedio,
+              ["Harina", "Huevos", "Tomate"], 25),
+
+    new Receta("Ensalada"),
+
+    new Receta(7, "Pizza", 60),
+
+    new Receta("Sopa", ["Agua", "Verduras"], 15)
+  };
+
+    for (int i = 0; i < recetas.Length; i++)
+    {
+      Console.WriteLine(recetas[i]);
+    }
+
+    Console.WriteLine();
+    Console.WriteLine("--JSON--");
+    Console.WriteLine();
+
+    for (int i = 0; i < recetas.Length; i++)
+    {
+      Console.WriteLine(recetas[i].ToJson());
+    }
   }
 }
